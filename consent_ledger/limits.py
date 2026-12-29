@@ -1,0 +1,15 @@
+"""Hard limits used while parsing untrusted input."""
+
+MAX_LINE_BYTES = 4096
+MAX_FILE_BYTES = 16 * 1024 * 1024
+MAX_EVENTS = 100000
+MAX_FIELD_CHARS = 128
+MAX_KEY_BYTES = 4096
+MIN_KEY_BYTES = 16
+MAX_JSON_DEPTH = 2
+MAX_CHECKPOINT_BYTES = 4096
+GENESIS_HASH = "0" * 64
+FORMAT_VERSION = 1
+ALG_SHA256 = "sha256"
+ALG_HMAC = "hmac-sha256"
+DECISIONS = ("granted", "revoked")

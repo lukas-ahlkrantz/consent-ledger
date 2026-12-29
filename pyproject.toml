@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "consent-ledger"
+version = "0.1.0"
+description = "Offline append-only ledger for consent events"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Lukas Ahlkrantz" }]
+dependencies = []
+
+[project.scripts]
+consent-ledger = "consent_ledger.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["consent_ledger*"]
